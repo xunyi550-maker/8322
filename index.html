@@ -3,32 +3,144 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daisy zHang · Home</title>
+  <title>Daisy Zhang · Portfolio</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="legacy-links.js" defer></script>
+  <script src="navigation.js" defer></script>
 </head>
 <body>
-<div class="site home">
   <header>
     <div class="header-inner">
-      <a class="brand" href="index.html">DAISY / PORTFOLIO</a>
+      <a class="brand" href="#home">Daisy Zhang</a>
       <nav aria-label="Portfolio">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="connect.html">Connect</a>
-        <a href="contact.html">Contact</a>
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#connect">Connect</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
   <main>
-    <div class="home-note">01 — THE ART OF NOTICING</div>
-    <h1 class="hero-title"><img src="images/daisy-title.png" alt="Daisy zHang"></h1>
-    <div class="home-caption">
-      <p>ART / DESIGN / STORIES</p>
-      <p>A space for ideas, imagination and everyday inspiration.</p>
+    <div class="opening">
+      <section id="home" class="panel home" aria-labelledby="home-title">
+        <div class="panel-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Art / Design / Stories</p>
+            <h1 id="home-title">Daisy <em>Zhang</em></h1>
+            <p>I notice the little things and turn them into stories.</p>
+            <a class="editorial-link" href="#projects">Explore the projects <span aria-hidden="true">↘</span></a>
+          </div>
+          <a class="hero-next" href="#about">About me <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+      <section id="about" class="panel about" aria-labelledby="about-title">
+        <div class="panel-inner">
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="eyebrow">About</p>
+              <h2 id="about-title">About me</h2>
+              <p>I care about how things feel, not just how they look. Designing, drawing and writing are ways for me to express ideas and explore subtle emotions.</p>
+              <p>The twilight ocean reminds me that the most meaningful feelings can be quiet and shared.</p>
+            </div>
+            <div class="gallery" aria-label="Interests">
+              <figure><img loading="lazy" decoding="async" src="images/about-img46381.jpg" alt="A game character in a video editor"><figcaption>Games</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="images/about-202611102228591.png" alt="A display of dolls and collectibles"><figcaption>Dolls &amp; Collecting</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="images/about-202611102250411.png" alt="Trees silhouetted against the evening sky"><figcaption>Inspiration</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="images/about-img454121.png" alt="A pencil drawing of a character"><figcaption>Drawing</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="images/about-202611102242081.png" alt="A record player"><figcaption>Music</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="images/about-202611101123181.png" alt="A digital illustration of a blue-haired character"><figcaption>Creativity</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
+    <section id="projects" class="panel projects" aria-labelledby="projects-title">
+      <div class="panel-inner">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected projects</h2>
+          <p class="intro">Three projects across film, conservation and clean energy.</p>
+        </div>
+        <div class="cards project-grid">
+            <article>
+              <div class="project-media film-media">
+                <video controls playsinline preload="none" width="1082" height="720" poster="images/the-track-poster.jpg" aria-label="The Track, a stop-motion short film">
+                  <source src="videos/the-track.mp4" type="video/mp4">
+                  <a href="videos/the-track.mp4">Download The Track</a>
+                </video>
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow">FILM</p>
+                <h3>Stop-motion Thriller</h3>
+                <p>A team-made suspenseful short film about a rabbit and an unexpected trap.</p>
+                <div class="role"><p class="eyebrow">MY ROLE</p><p>Scriptwriting, puppet making, scene setup, green-screen compositing and editing.</p></div>
+                <p class="tag">Storytelling / Animation</p>
+              </div>
+            </article>
+            <article>
+              <div class="project-media">
+                <img loading="lazy" decoding="async" src="images/projects-screenshot1.jpg" alt="An interview filmed for the documentary">
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow">DOCUMENTARY</p>
+                <h3>Ecological Protection</h3>
+                <p>A documentary exploring wildlife and local conservation through fieldwork and interviews.</p>
+                <div class="role"><p class="eyebrow">MY ROLE</p><p>Interview questions, on-location filming and video post-production.</p></div>
+                <p class="tag">Research / Filmmaking</p>
+              </div>
+            </article>
+            <article>
+              <div class="project-media solar-pair">
+                <img loading="lazy" decoding="async" width="1344" height="1208" src="images/solar-lamp.jpg" alt="The wooden lamp prototype with its solar panel">
+                <img loading="lazy" decoding="async" width="1342" height="1208" src="images/solar-circuit.jpg" alt="The circuit being assembled at the workbench">
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow">STEM</p>
+                <h3>Solar-Powered Mini Lamp</h3>
+                <p>A solar-powered lamp prototype exploring energy-efficient functional design.</p>
+                <div class="role"><p class="eyebrow">MY ROLE</p><p>Component assembly, circuit testing and outer casing design.</p></div>
+                <p class="tag">Prototyping / Clean Energy</p>
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+    <section id="connect" class="panel connect" aria-labelledby="connect-title">
+      <div class="panel-inner">
+        <div class="section-heading">
+          <h2 id="connect-title">Let's create together.</h2>
+          <p class="intro">Learning, playing and making things are even more interesting when we share ideas.</p>
+        </div>
+        <div class="cards connect-grid">
+          <article>
+            <h3>Study Together</h3>
+            <p>Exchange ideas, review school topics and work through challenging questions with classmates.</p>
+          </article>
+          <article>
+            <h3>Play Together</h3>
+            <p>Games I enjoy exploring with friends:</p>
+            <ul><li>Sky: Children of the Light</li><li>Identity V</li><li>VALORANT</li></ul>
+          </article>
+          <article>
+            <h3>Create Together</h3>
+            <p>Explore art, share creative inspiration and develop ideas through drawing, design and storytelling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="panel contact" aria-labelledby="contact-title">
+      <div class="panel-inner">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Good ideas begin<br>with a <em>conversation.</em></h2>
+        <p class="intro">For school projects, creative discussions and shared interests.</p>
+        <p class="contact-note">Use the school-approved contact channel to get in touch.</p>
+      </div>
+    </section>
   </main>
-</div>
+  <footer>
+    <div class="panel-inner">
+      <span>Daisy Zhang</span>
+      <a class="editorial-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>
