@@ -6,6 +6,7 @@
   <title>Daisy Zhang · Portfolio</title>
   <link rel="stylesheet" href="styles.css">
   <script src="navigation.js" defer></script>
+  <script src="stop-motion.js" defer></script>
 </head>
 <body>
   <header>
@@ -24,6 +25,9 @@
     <div class="opening">
       <section id="home" class="panel home" aria-labelledby="home-title">
         <div class="panel-inner">
+          <button class="ocean-entry" type="button" aria-haspopup="dialog" hidden>
+            <span>Watch the waves <span aria-hidden="true">↗</span></span>
+          </button>
           <div class="hero-copy">
             <p class="eyebrow">Art / Design / Stories</p>
             <h1 id="home-title">Daisy <em>Zhang</em></h1>
@@ -43,12 +47,12 @@
               <p>The twilight ocean reminds me that the most meaningful feelings can be quiet and shared.</p>
             </div>
             <div class="gallery" aria-label="Interests">
-              <figure><img loading="lazy" decoding="async" src="images/about-img46381.jpg" alt="A game character in a video editor"><figcaption>Games</figcaption></figure>
-              <figure><img loading="lazy" decoding="async" src="images/about-202611102228591.png" alt="A display of dolls and collectibles"><figcaption>Dolls &amp; Collecting</figcaption></figure>
-              <figure><img loading="lazy" decoding="async" src="images/about-202611102250411.png" alt="Trees silhouetted against the evening sky"><figcaption>Inspiration</figcaption></figure>
-              <figure><img loading="lazy" decoding="async" src="images/about-img454121.png" alt="A pencil drawing of a character"><figcaption>Drawing</figcaption></figure>
-              <figure><img loading="lazy" decoding="async" src="images/about-202611102242081.png" alt="A record player"><figcaption>Music</figcaption></figure>
-              <figure><img loading="lazy" decoding="async" src="images/about-202611101123181.png" alt="A digital illustration of a blue-haired character"><figcaption>Creativity</figcaption></figure>
+              <figure><a class="photo-zoom" href="images/about-img46381.jpg" aria-label="Enlarge: A game character in a video editor" data-caption="A game scene captured in a video editing timeline."><img loading="lazy" decoding="async" src="images/about-img46381.jpg" alt="A game character in a video editor"></a><figcaption>Games</figcaption></figure>
+              <figure><a class="photo-zoom" href="images/about-202611102228591.png" aria-label="Enlarge: A display of dolls and collectibles" data-caption="A collection of dolls and miniature objects gathered in one display."><img loading="lazy" decoding="async" src="images/about-202611102228591.png" alt="A display of dolls and collectibles"></a><figcaption>Dolls &amp; Collecting</figcaption></figure>
+              <figure><a class="photo-zoom" href="images/about-202611102250411.png" aria-label="Enlarge: Trees silhouetted against the evening sky" data-caption="Silhouetted trees frame the last light of the day."><img loading="lazy" decoding="async" src="images/about-202611102250411.png" alt="Trees silhouetted against the evening sky"></a><figcaption>Inspiration</figcaption></figure>
+              <figure><a class="photo-zoom" href="images/about-img454121.png" aria-label="Enlarge: A pencil drawing of a character" data-caption="A pencil character study with notes in the margins."><img loading="lazy" decoding="async" src="images/about-img454121.png" alt="A pencil drawing of a character"></a><figcaption>Drawing</figcaption></figure>
+              <figure><a class="photo-zoom" href="images/about-202611102242081.png" aria-label="Enlarge: A record player" data-caption="A record player that captures my love of music."><img loading="lazy" decoding="async" src="images/about-202611102242081.png" alt="A record player"></a><figcaption>Music</figcaption></figure>
+              <figure><a class="photo-zoom" href="images/about-202611101123181.png" aria-label="Enlarge: A digital illustration of a blue-haired character" data-caption="A digital character illustration in cool blue tones."><img loading="lazy" decoding="async" src="images/about-202611101123181.png" alt="A digital illustration of a blue-haired character"></a><figcaption>Creativity</figcaption></figure>
             </div>
           </div>
         </div>
@@ -74,11 +78,29 @@
                 <p>A team-made suspenseful short film about a rabbit and an unexpected trap.</p>
                 <div class="role"><p class="eyebrow">MY ROLE</p><p>Scriptwriting, puppet making, scene setup, green-screen compositing and editing.</p></div>
                 <p class="tag">Storytelling / Animation</p>
+                <section class="stop-motion" aria-labelledby="studio-title">
+                  <h4 id="studio-title">Stop-motion studio</h4>
+                  <p>Pose the puppet, take a photo, then repeat to make a short film.</p>
+                  <canvas width="600" height="340" role="img" aria-label="3D puppet on a miniature stage">Your browser does not display the puppet stage.</canvas>
+                  <div class="pose-controls">
+                    <label>Left arm <input name="left" type="range" min="0" max="165" value="18"></label>
+                    <label>Right arm <input name="right" type="range" min="0" max="165" value="18"></label>
+                    <label>Turn <input name="turn" type="range" min="-180" max="180" value="-18"></label>
+                    <label>Bend <input name="bend" type="range" min="0" max="70" value="0"></label>
+                  </div>
+                  <div class="studio-actions">
+                    <button type="button" data-action="capture">Take photo</button>
+                    <button type="button" data-action="play" disabled>Play loop</button>
+                    <button type="button" data-action="undo" disabled>Undo last</button>
+                  </div>
+                  <p class="frame-count" role="status">0 frames</p>
+                  <ol class="filmstrip" aria-label="Captured frames"></ol>
+                </section>
               </div>
             </article>
             <article>
               <div class="project-media">
-                <img loading="lazy" decoding="async" src="images/projects-screenshot1.jpg" alt="An interview filmed for the documentary">
+                <a class="photo-zoom" href="images/projects-screenshot1.jpg" aria-label="Enlarge: An interview filmed for the documentary" data-caption="An interview filmed for our documentary on local conservation."><img loading="lazy" decoding="async" src="images/projects-screenshot1.jpg" alt="An interview filmed for the documentary"></a>
               </div>
               <div class="project-copy">
                 <p class="eyebrow">DOCUMENTARY</p>
@@ -90,8 +112,8 @@
             </article>
             <article>
               <div class="project-media solar-pair">
-                <img loading="lazy" decoding="async" width="1344" height="1208" src="images/solar-lamp.jpg" alt="The wooden lamp prototype with its solar panel">
-                <img loading="lazy" decoding="async" width="1342" height="1208" src="images/solar-circuit.jpg" alt="The circuit being assembled at the workbench">
+                <a class="photo-zoom" href="images/solar-lamp.jpg" aria-label="Enlarge: The wooden lamp prototype with its solar panel" data-caption="A wooden lamp prototype topped with a small solar panel."><img loading="lazy" decoding="async" width="1344" height="1208" src="images/solar-lamp.jpg" alt="The wooden lamp prototype with its solar panel"></a>
+                <a class="photo-zoom" href="images/solar-circuit.jpg" aria-label="Enlarge: The circuit being assembled at the workbench" data-caption="A closer look at the circuit assembly for the solar-powered lamp."><img loading="lazy" decoding="async" width="1342" height="1208" src="images/solar-circuit.jpg" alt="The circuit being assembled at the workbench"></a>
               </div>
               <div class="project-copy">
                 <p class="eyebrow">STEM</p>
@@ -142,5 +164,21 @@
       <a class="editorial-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <dialog class="ocean-view" aria-label="Ocean immersion">
+    <video loop muted playsinline preload="none" poster="images/twilight-waves.jpg">
+      <source src="videos/waves.mp4?v=2" type="video/mp4">
+    </video>
+    <div class="ocean-controls">
+      <button type="button" class="ocean-sound" aria-label="Wave sound" aria-pressed="false">Sound off</button>
+      <form method="dialog"><button type="submit" autofocus aria-label="Exit immersion">×</button></form>
+    </div>
+  </dialog>
+  <dialog class="photo-viewer" aria-label="Enlarged photo" aria-describedby="photo-caption">
+    <form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
+    <figure>
+      <img alt="">
+      <figcaption id="photo-caption"></figcaption>
+    </figure>
+  </dialog>
 </body>
 </html>
