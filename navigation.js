@@ -46,7 +46,7 @@ if ("IntersectionObserver" in window && window.matchMedia("(prefers-reduced-moti
     .forEach(element => reveal.observe(element));
 }
 
-const viewer = document.querySelector(".photo-viewer");
+const viewer = document.querySelector(".photo-viewer:not(.support-dialog)");
 if (typeof viewer?.showModal === "function") {
   const photo = viewer.querySelector("img");
   const caption = viewer.querySelector("figcaption");
@@ -91,3 +91,16 @@ if (typeof oceanView?.showModal === "function") {
     entry.focus({ preventScroll: true });
   });
 }
+
+const supportDialog = document.querySelector(".support-dialog");
+document.querySelector(".support-button").addEventListener("click", () => supportDialog.showModal());
+supportDialog.addEventListener("click", event => {
+  if (event.target === supportDialog) supportDialog.close();
+});
+
+const fieldAlbum = document.querySelector(".field-album");
+fieldAlbum.addEventListener("toggle", () => {
+  if (!fieldAlbum.open) {
+    fieldAlbum.querySelectorAll("video").forEach(video => video.pause());
+  }
+});

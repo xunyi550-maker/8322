@@ -19,6 +19,11 @@
         <a href="#connect">Connect</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="support-button" type="button" aria-label="Support the author · 打赏作者" title="Support the author · 打赏作者" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4h-7v-3m7-4h-2M6 6h1m10 0h1M6 17h1"/>
+        </svg>
+      </button>
     </div>
   </header>
   <main>
@@ -99,9 +104,34 @@
               </div>
             </article>
             <article>
-              <div class="project-media">
-                <a class="photo-zoom" href="images/projects-screenshot1.jpg" aria-label="Enlarge: An interview filmed for the documentary" data-caption="An interview filmed for our documentary on local conservation."><img loading="lazy" decoding="async" src="images/projects-screenshot1.jpg" alt="An interview filmed for the documentary"></a>
-              </div>
+              <details class="project-media field-album">
+                <summary>
+                  <img src="images/ecology-0489.jpg" alt="" loading="lazy">
+                  <span class="field-album-label">Fieldwork album <small>2 photos · 2 clips</small></span>
+                </summary>
+                <div class="field-album-grid">
+                  <figure>
+                    <a class="photo-zoom" href="images/projects-screenshot1.jpg" aria-label="Enlarge: An interview filmed for the documentary" data-caption="An interview filmed for our documentary on local conservation."><img loading="lazy" decoding="async" src="images/projects-screenshot1.jpg" alt="An interview filmed for the documentary"></a>
+                    <figcaption>Documentary interview</figcaption>
+                  </figure>
+                  <figure>
+                    <a class="photo-zoom" href="images/ecology-snow.jpg" aria-label="Enlarge: Snowy woodland" data-caption="Sunlight falls through the trees beside a snow-covered cabin."><img src="images/ecology-snow.jpg" alt="Sunlight through trees in a snowy woodland" loading="lazy"></a>
+                    <figcaption>Snowy woodland</figcaption>
+                  </figure>
+                  <figure>
+                    <video controls playsinline preload="none" poster="images/ecology-0489.jpg" aria-label="A cabin in the snowy woods">
+                      <source src="videos/ecology-0489.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>A cabin in the woods</figcaption>
+                  </figure>
+                  <figure>
+                    <video controls playsinline preload="none" poster="images/ecology-0561.jpg" aria-label="A trail sign in the snow">
+                      <source src="videos/ecology-0561.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>A trail sign in the snow</figcaption>
+                  </figure>
+                </div>
+              </details>
               <div class="project-copy">
                 <p class="eyebrow">DOCUMENTARY</p>
                 <h3>Ecological Protection</h3>
@@ -172,6 +202,12 @@
       <button type="button" class="ocean-sound" aria-label="Wave sound" aria-pressed="false">Sound off</button>
       <form method="dialog"><button type="submit" autofocus aria-label="Exit immersion">×</button></form>
     </div>
+  </dialog>
+  <dialog class="photo-viewer support-dialog" aria-labelledby="support-title">
+    <form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
+    <h2 id="support-title">Support the author · 打赏作者</h2>
+    <img src="images/wechat-support.jpg" loading="lazy" alt="微信支付打赏二维码">
+    <p>Scan with WeChat to leave an optional tip.</p>
   </dialog>
   <dialog class="photo-viewer" aria-label="Enlarged photo" aria-describedby="photo-caption">
     <form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
